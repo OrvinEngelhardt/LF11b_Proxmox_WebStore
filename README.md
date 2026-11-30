@@ -42,17 +42,13 @@ Do: 6 UE
 
 ![Bild](https://raw.githubusercontent.com/OrvinEngelhardt/LF11b_Proxmox_WebStore/refs/heads/main/LF11b-Projekt.png)
 
-    
-3. IT-Grundschutz-Modellierung (Mo+Di)
-
-
-
-5. Schutzbedarfsanalyse (Di)
-6. Risikoanalyse (Di)
-7. TOM-Ableitung und Umsetzung (Mi+Do)
-8. Dokumentation (Mi+Do)
-9. Präsentation (Fr)
-10. Reflexion und Restrisiko-Einschätzung (Fr)
+2. Schutzbedarfsanalyse (Mo + Di)
+3. Risikoanalyse (Di)
+4. IT-Grundschutz-Modellierung (MI)
+5. TOM-Ableitung und Umsetzung (Mi+Do)
+6. Dokumentation (Mi+Do)
+7. Präsentation (Fr)
+8. Reflexion und Restrisiko-Einschätzung (Fr)
 
 
 
