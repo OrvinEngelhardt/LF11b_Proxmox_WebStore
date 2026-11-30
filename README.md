@@ -7,7 +7,7 @@ Der Online Shop wir nur Lokal im netzwerk erreichbar sein da keine Öffentliche 
 
 ## Projektphasen/Planung
 
-1. Projektplanung -> Zielformulierung (Mo)
+### 1. Projektplanung -> Zielformulierung (Mo) ###
 #### GitHub [https://github.com/OrvinEngelhardt/LF11b_Proxmox_WebStore](https://)
 #### Ziel: #####
 - Aufsetzen eines Proxmox Servers auf Notebook. Zugriff auf den Proxmox Server per Lokaler Webanwendung. Einrichten einer Debian VM , auf der VM einrichten einer WordPress Instannz für den Webserver/Online Shop. Einrichten eines CheckMK Monitoring für erhöhte verfügbarkeit. 
@@ -22,13 +22,13 @@ Der Online Shop wir nur Lokal im netzwerk erreichbar sein da keine Öffentliche 
 
 ![Bild](https://raw.githubusercontent.com/OrvinEngelhardt/LF11b_Proxmox_WebStore/refs/heads/main/LF11b-Projekt.png)
 
-2. Schutzbedarfsanalyse (Mo + Di)
-3. Risikoanalyse (Di)
-4. IT-Grundschutz-Modellierung (MI)
-5. TOM-Ableitung und Umsetzung (Mi+Do)
-6. Dokumentation (Mi+Do)
-7. Präsentation (Fr)
-8. Reflexion und Restrisiko-Einschätzung (Fr)
+### 2. Schutzbedarfsanalyse (Mo + Di) ###
+### 3. Risikoanalyse (Di) ###
+### 4. IT-Grundschutz-Modellierung (MI) ###
+### 5. TOM-Ableitung und Umsetzung (Mi+Do) ###
+### 6. Dokumentation (Mi+Do) ###
+### 7. Präsentation (Fr) ###
+### 8. Reflexion und Restrisiko-Einschätzung (Fr) ###
 
 
 
