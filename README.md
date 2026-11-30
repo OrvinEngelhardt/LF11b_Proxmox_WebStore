@@ -5,18 +5,6 @@
 Aufsetzen eines Proxmox Servers, auf welchen ein Webserver mit einem Online Shop Läuft.
 Der Online Shop wir nur Lokal im netzwerk erreichbar sein da keine Öffentliche Adresse im Schulnetz zu verfügung steht und nur begrenzt Zeit ist. 
 
-## Ziel
-
-- Modellierung gemäß BSI IT-Grundschutz auf Basis des IT-Grundschutzhandbuchs
-- Schutzbedarfsanalyse für die Zielobjekte
-- Risikoanalyse für einzelne Zielobjekte
-- Ableitung von TOM aus der Planung
-- Umsetzung der TOM
-- Reflexion mit Einschätzung des Restrisikos
-- Begründung, wie mit der Risikobehandlung fortgefahren würde, wenn zusätzliche Zeit zur Verfügung steht
-- Einschätzung, wie für die selbstdefinierten Anforderungen und den daraus abgeleiteten Schutzbedarf das Restrisiko bewertet wird
-
-
 ## Verfügbare Stunden:
 
 Mo: 3 UE
