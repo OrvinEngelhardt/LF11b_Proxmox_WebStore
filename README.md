@@ -5,14 +5,6 @@
 Aufsetzen eines Proxmox Servers, auf welchen ein Webserver mit einem Online Shop Läuft.
 Der Online Shop wir nur Lokal im netzwerk erreichbar sein da keine Öffentliche Adresse im Schulnetz zu verfügung steht und nur begrenzt Zeit ist. 
 
-## Verfügbare Stunden:
-
-Mo: 3 UE
-Di: 6 UE
-Mi: 3 UE
-Do: 6 UE
-*Fr: 2 UE Präsentation + 2 UE SOL*
-
 ## Projektphasen/Planung
 
 1. Projektplanung -> Zielformulierung (Mo)
